@@ -3,7 +3,7 @@ const number=(key,label)=>({key,label,type:'number'})
 const lines=(key,label)=>({key,label,type:'lines'})
 const structured=(key,label)=>({key,label,type:'rows'})
 export const fields={
- listings:[number('budget','Maximum price (KZT)'),structured('listings','Listing records (JSON)')]
+ listings:[number('budget','Maximum price (KZT)'),text('areaFilter','Area contains (optional)',100),structured('listings','Listing records (JSON)')]
 }
 export function decode(spec,value){
  if(spec.type==='number'){if(!value.trim())throw Error(spec.label+' is required.');return Number(value)}

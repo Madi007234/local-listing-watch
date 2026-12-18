@@ -18,5 +18,14 @@
       "status": "shortlist"
     }
   ],
-  "note": "Works on supplied listings. Photo IDs must be supplied; live collection and Telegram are not connected."
+  "note": "Works on supplied listings. Photo IDs must be supplied; this report does not collect listings or send messages.",
+  "byArea": [
+    {
+      "area": "Kaskelen",
+      "count": 2,
+      "min": 145000,
+      "median": 157500,
+      "max": 170000
+    }
+  ]
 }

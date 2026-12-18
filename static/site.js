@@ -33,6 +33,12 @@ function resultCard(report){
  }
  if(report.revision!==undefined)output.append(elem('h3','Suggested revision'),elem('p',report.revision,'explanation'))
  if(report.related?.length)output.append(elem('h3','Related supplied sources'),elem('p',report.related.map(x=>x.title+' ('+x.hits+' terms)').join(' · ')))
+ if(report.byArea?.length){
+  output.append(elem('h3','Shortlist prices by area (KZT)'))
+  const list=elem('ul')
+  for(const x of report.byArea)list.append(elem('li',x.area+' · '+x.count+' listings · min '+x.min+' · median '+x.median+' · max '+x.max))
+  output.append(list)
+ }
  output.append(elem('p',report.note,'note'))
 }
 function clearReport(){result=null;lastInput=null;output.replaceChildren();by('export').disabled=true}
