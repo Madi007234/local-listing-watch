@@ -18,7 +18,7 @@
 | Studio with desk | `shortlist` | Kaskelen · 145,000 KZT |
 | 1-bedroom near campus | `shortlist` | Kaskelen · 170,000 KZT |
 
-> Works on supplied listings. Photo IDs must be supplied; live collection and Telegram are not connected.
+> Works on supplied listings. Photo IDs must be supplied, and this report does not collect listings or send messages.
 
 ## New result details
 

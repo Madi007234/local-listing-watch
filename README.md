@@ -34,13 +34,13 @@ The bundled example shows a shortlist, a likely duplicate, and an item over budg
 
 ## Optional local AI explanation
 
-The base report is deterministic and does not use a model. For a separate explanation, run Ollama locally, set `ATLAS_OLLAMA_MODEL` to a model you already installed, and restart the app. Then select **Explain with local Ollama** after running a report. The explanation is separate from the findings; verify suggestions before relying on them.
+The base report is deterministic and does not use a model. For a separate explanation, run Ollama locally, set `ATLAS_OLLAMA_MODEL` to a model you already installed, and restart the app. Then select **Explain with local Ollama** after running a report. The explanation is separate from the findings, so verify suggestions before relying on them.
 
 **Optional Telegram digest.** Set `ATLAS_BUDGET_KZT` (numeric), then run `npm run cli -- listing-digest examples/listings.csv` for a local preview. To send to your own configured chat, set `ATLAS_TELEGRAM_TOKEN` and `ATLAS_TELEGRAM_CHAT_ID` and append `--send`. Never commit these values.
 
 ## Boundaries and data
 
-No marketplace scraping or automatic monitoring. Duplicate grouping is approximate. The optional Telegram action sends only when explicitly invoked from the CLI with your own bot configuration. The Node server listens only on loopback. Reports are not automatically uploaded; labeled optional connectors are the exception and use only the inputs noted in the interface.
+No marketplace scraping or automatic monitoring. Duplicate grouping is approximate. The optional Telegram action sends only when explicitly invoked from the CLI with your own bot configuration. The Node server listens only on loopback. Reports are not automatically uploaded. Labeled optional connectors use only the inputs noted in the interface.
 
 ## Tests
 
@@ -49,7 +49,7 @@ npm test
 npm run test:coverage
 ```
 
-Tests cover the bundled report, invalid input, the CLI, browser assets, and the local API. Integration tests for optional providers use mocked responses; no credentials or outbound provider action are required. GitHub Actions runs on Windows and Linux with Node.js 22 and 24.
+Tests cover the bundled report, invalid input, the CLI, browser assets, and the local API. Integration tests for optional providers use mocked responses, so no credentials or outbound provider action are required. GitHub Actions runs on Windows and Linux with Node.js 22 and 24.
 
 | Path | Purpose |
 |:--|:--|
@@ -72,4 +72,11 @@ Set Area contains to a neighborhood or city. The filter is a case-insensitive su
 3. Open [http://127.0.0.1:3090](http://127.0.0.1:3090). Click **Load sample → Run workflow → Export JSON**.
 4. To run from the terminal: `npm run cli -- examples/input.json`. To run checks: `npm test`.
 
-Если порт занят: в PowerShell выполни `$env:PORT = "3100"; npm start`, затем открой `http://127.0.0.1:3100`. Если PowerShell блокирует npm.ps1, используй `npm.cmd start` или `node src/server.js`. Если команда Node не найдена, открой новый PowerShell после установки. Внешний доступ к localhost не нужен.
+Если порт занят, выполни в PowerShell:
+
+```powershell
+$env:PORT = "3100"
+npm start
+```
+
+Затем открой `http://127.0.0.1:3100`. Если PowerShell блокирует npm.ps1, используй `npm.cmd start` или `node src/server.js`. Если команда Node не найдена, открой новый PowerShell после установки. Внешний доступ к localhost не нужен.

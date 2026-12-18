@@ -22,5 +22,5 @@ export function listings(input){
   const median=prices.length%2?prices[middle]:(prices[middle-1]+prices[middle])/2
   return {area,count:prices.length,min:round(prices[0]),median:round(median),max:round(prices.at(-1))}
  })
- return {...summary('Listing shortlist',{Reviewed:rows.length,Shortlisted:shortlist.length,Duplicates:duplicates,'Over budget':over,...(areaQuery?{'Outside area':excluded}:{})},shortlist.map(x=>({title:x.title,detail:x.area+' · '+round(x.price).toLocaleString('en')+' KZT',status:'shortlist'})),'Works on supplied listings. Photo IDs must be supplied; this report does not collect listings or send messages.'),byArea}
+ return {...summary('Listing shortlist',{Reviewed:rows.length,Shortlisted:shortlist.length,Duplicates:duplicates,'Over budget':over,...(areaQuery?{'Outside area':excluded}:{})},shortlist.map(x=>({title:x.title,detail:x.area+' · '+round(x.price).toLocaleString('en')+' KZT',status:'shortlist'})),'Works on supplied listings. Photo IDs must be supplied, and this report does not collect listings or send messages.'),byArea}
 }

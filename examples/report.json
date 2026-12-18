@@ -18,7 +18,7 @@
       "status": "shortlist"
     }
   ],
-  "note": "Works on supplied listings. Photo IDs must be supplied; this report does not collect listings or send messages.",
+  "note": "Works on supplied listings. Photo IDs must be supplied, and this report does not collect listings or send messages.",
   "byArea": [
     {
       "area": "Kaskelen",
