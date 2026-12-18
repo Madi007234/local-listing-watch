@@ -1,0 +1,29 @@
+{
+  "listings": {
+    "budget": 190000,
+    "listings": [
+      {
+        "title": "1-bedroom near campus",
+        "area": "Kaskelen",
+        "price": 170000,
+        "photoId": "a"
+      },
+      {
+        "title": "Apartment near university",
+        "area": "Kaskelen",
+        "price": 175000,
+        "photoId": "a"
+      },
+      {
+        "title": "Studio with desk",
+        "area": "Kaskelen",
+        "price": 145000
+      },
+      {
+        "title": "New apartment",
+        "area": "Almaty",
+        "price": 240000
+      }
+    ]
+  }
+}

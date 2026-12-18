@@ -1,0 +1,22 @@
+{
+  "headline": "Listing shortlist",
+  "metrics": {
+    "Reviewed": 4,
+    "Shortlisted": 2,
+    "Duplicates": 1,
+    "Over budget": 1
+  },
+  "findings": [
+    {
+      "title": "Studio with desk",
+      "detail": "Kaskelen · 145,000 KZT",
+      "status": "shortlist"
+    },
+    {
+      "title": "1-bedroom near campus",
+      "detail": "Kaskelen · 170,000 KZT",
+      "status": "shortlist"
+    }
+  ],
+  "note": "Works on supplied listings. Photo IDs must be supplied; live collection and Telegram are not connected."
+}
